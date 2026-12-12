@@ -1,0 +1,15 @@
+# Large model weights & downloaded runtime binaries (fetched via `python download_assets.py`)
+models/*.gguf
+models/*.safetensors
+engine/
+data/
+
+# Runtime logs, user prediction outputs, and Python bytecode
+outputs/
+*.log
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
